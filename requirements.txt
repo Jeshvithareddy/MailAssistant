@@ -1,0 +1,14 @@
+# Core app
+streamlit>=1.36
+pandas
+matplotlib
+scikit-learn
+pydantic
+python-dotenv
+
+# LLM providers (both installed so the provider can be switched in Settings)
+google-genai      # Google Gemini API (primary provider)
+anthropic         # Anthropic Claude API (secondary provider)
+
+# Testing
+pytest

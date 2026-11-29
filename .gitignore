@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite3
+*.backup-*
+.pytest_cache/
+.DS_Store
+backups/
+
+reports/
+stage6_files.zip
